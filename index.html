@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- ===== HEAD SECTION / METADATA TAGS ===== -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Complete Tags Demo</title>
+
+    <!-- STYLE TAG -->
+    <style>
+        body { font-family: 'Times New Roman', Times, serif; margin: 0px; }
+        table, th, td { border: 1px solid black; border-collapse: collapse; padding: 5px; }
+        section { margin-bottom: 40px; }
+        header, footer { background: #f2f2f2; padding: 10px; }
+    </style>
+
+    <!-- SCRIPT TAG -->
+    <script>
+        function showMessage() {
+            alert("Button Clicked!");
+        }
+    </script>
+</head>
+
+<body>
+
+<!-- ===== HEADER TAGS (Semantic Header Section) ===== -->
+<header>
+    <h1>Main Heading (h1)</h1>
+    <h2>Sub Heading (h2)</h2>
+</header>
+
+<main>
+
+<!-- ===== PARAGRAPH & TEXT FORMATTING TAGS ===== -->
+<section>
+    <h2>Text Formatting</h2>
+
+    <p>This is a paragraph tag.</p>
+    <p><b>Bold</b> | <strong>Strong</strong></p>
+    <p><i>Italic</i> | <em>Emphasis</em></p>
+    <p><u>Underline</u> | <mark>Highlight</mark></p>
+    <p><small>Small text</small></p>
+    <p><del>Deleted</del> | <ins>Inserted</ins></p>
+    <p>H<sub>2</sub>O and X<sup>2</sup></p>
+
+    <blockquote>This is a blockquote.</blockquote>
+    <q>This is a short quote.</q>
+
+    <p><code>console.log("Hello World")</code></p>
+
+    <pre>
+Line 1
+Line 2
+    </pre>
+</section>
+
+<!-- ===== LINK TAGS ===== -->
+<section>
+    <h2>Anchor Tag</h2>
+    <a href="https://google.com" target="_blank">Visit Google</a>
+</section>
+
+<!-- ===== IMAGE & MEDIA TAGS ===== -->
+<section>
+    <h2>Images & Media</h2>
+
+    <!-- IMAGE TAG -->
+    <img src="https://via.placeholder.com/150" alt="Sample Image">
+
+    <br><br>
+
+    <!-- AUDIO TAG -->
+    <audio controls>
+        <source src="" type="audio/mpeg">
+    </audio>
+
+    <br><br>
+
+    <!-- VIDEO TAG -->
+    <video width="200" controls>
+        <source src="www.youtube.com" type="video/mp4">
+    </video>
+
+    <br><br>
+
+    <!-- IFRAME TAG -->
+    <iframe src="https://example.com" width="300" height="150"></iframe>
+</section>
+
+<!-- ===== LIST TAGS ===== -->
+<section>
+    <h2>Lists</h2>
+
+    <!-- UNORDERED LIST -->
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+    </ul>
+
+    <!-- ORDERED LIST -->
+    <ol>
+        <li>First</li>
+        <li>Second</li>
+    </ol>
+
+    <!-- DESCRIPTION LIST -->
+    <dl>
+        <dt>HTML</dt>
+        <dd>Markup Language</dd>
+    </dl>
+</section>
+
+<!-- ===== TABLE TAGS ===== -->
+<section>
+    <h2>Table</h2>
+
+    <table>
+        <caption>Sample Table</caption>
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Mohan</td>
+                <td>25</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="2">Footer</td>
+            </tr>
+        </tfoot>
+    </table>
+</section>
+
+<!-- ===== FORM TAGS ===== -->
+<section>
+    <h2>Form</h2>
+
+    <form>
+        <label>Name:</label>
+        <input placeholder="Enter your name " type="text"><br><br>
+
+        <label>Message:</label>
+        <textarea placeholder="Enter your message"></textarea><br><br>
+
+        <label>Select Option:</label>
+        <select>
+            <option>Option 1</option>
+            <option>Option 2</option>
+        </select>
+
+        <br><br>
+
+        <button type="button" onclick="showMessage()">Click Me</button>
+    </form>
+</section>
+
+<!-- ===== SEMANTIC HTML5 TAGS ===== -->
+<section>
+    <h2>Semantic Elements</h2>
+
+    <article>This is an article.</article>
+    <aside>This is aside content.</aside>
+
+    <figure>
+        <img src="https://via.placeholder.com/100">
+        <figcaption>Image Caption</figcaption>
+    </figure>
+
+    <details>
+        <summary>Click to Expand</summary>
+        Hidden details content.
+    </details>
+
+    <dialog open>This is a dialog box.</dialog>
+</section>
+
+<!-- ===== GRAPHICS TAGS ===== -->
+<section>
+    <h2>Graphics</h2>
+
+    <!-- CANVAS -->
+    <canvas width="200" height="100" style="border:1px solid black;"></canvas>
+
+    <!-- SVG -->
+    <svg width="100" height="100">
+        <circle cx="50" cy="50" r="40" stroke="green" fill="white"/>
+    </svg>
+</section>
+
+</main>
+
+<!-- ===== FOOTER TAG ===== -->
+<footer>
+    <p>&copy; 2026 HTML Demo</p>
+</footer>
+
+</body>
+</html>
